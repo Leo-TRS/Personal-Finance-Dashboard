@@ -1,0 +1,5 @@
+# Données réelles et secrets : jamais publiés
+data/
+*.csv
+*.xlsx
+.env
